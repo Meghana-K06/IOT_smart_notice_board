@@ -227,7 +227,7 @@ const StudentSignupScreen = ({ navigation }) => {
                                 color: theme.text,
                                 borderColor: errors.fullName || errors.full_name ? '#EF4444' : theme.border 
                             }]}
-                            placeholder="Full Name"
+                            placeholder="name"
                             placeholderTextColor={theme.subtext}
                             value={fullName}
                             onChangeText={(text) => {

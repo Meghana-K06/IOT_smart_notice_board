@@ -85,12 +85,7 @@
     "runtimeVersion": {
       "policy": "appVersion"
     },
-    "extra": {
-      "eas": {
-        "projectId": "8c302c12-9db5-4156-be3f-9e39c20a0886"
-      }
-    },
-    "owner": "technicalmaithili",
+    
     "updates": {
       "url": "https://u.expo.dev/8c302c12-9db5-4156-be3f-9e39c20a0886"
     }
